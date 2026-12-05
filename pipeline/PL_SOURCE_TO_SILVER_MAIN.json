@@ -73,7 +73,7 @@
 		"variables": {
 			"test": {
 				"type": "String",
-				"defaultValue": "neon_"
+				"defaultValue": "neon_postgres"
 			}
 		},
 		"annotations": []
